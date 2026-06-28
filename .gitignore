@@ -1,0 +1,14 @@
+*
+!.gitignore
+!.nojekyll
+!CNAME
+!index.html
+!assets/
+!assets/app.js
+!assets/styles.css
+!data/
+!data/moments-index.json
+!data/thumbnails/
+!data/thumbnails/**
+!data/*/
+!data/*/*.jpg
