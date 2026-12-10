@@ -8,6 +8,7 @@
 !assets/styles.css
 !data/
 !data/moments-index.json
+!data/search-index.json
 !data/thumbnails/
 !data/thumbnails/**
 !data/*/
